@@ -5,9 +5,10 @@ This repository contains the code used for the analysis published in "Ecosystem 
 For questions, please contact Raphael Ganzenmüller (r.ganzenmueller@lmu.de).
 
 ## Associated Publications
-.
 
-* **Data:** Ganzenmüller et al., Ecosystem carbon mapping reduces global land use change flux estimates [Data set], Zenodo (2026), https://doi.org/10.5281/zenodo.22113321
+Ganzenmüller, R., Obermeier, W. A. & Pongratz, J. (2026). Ecosystem carbon mapping reduces global land use change flux estimates. Commun Earth Environ 7, 985. https://doi.org/10.1038/s43247-026-04264-7
+
+* **Data:** Ganzenmüller, R., Obermeier, W. A. & Pongratz, J. (2026). Ecosystem carbon mapping reduces global land use change flux estimates [Dataset]. Zenodo. https://doi.org/10.5281/zenodo.22113321
 
 ## Associated Input Data
 The input data for this analysis are sourced from various publicly available datasets:
